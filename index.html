@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanvi Shelar Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7ff;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#6c63ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:#6c63ff;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:linear-gradient(
+-45deg,
+#6c63ff,
+#8b5cf6,
+#00c6ff,
+#0072ff
+);
+background-size:400% 400%;
+animation:gradientBG 10s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.hero h1{
+font-size:65px;
+}
+
+.hero p{
+font-size:22px;
+margin:15px 0;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:white;
+color:#6c63ff;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* ABOUT */
+
+.about{
+padding:100px 10%;
+background:white;
+}
+
+.about-container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+}
+
+.about img{
+width:280px;
+height:280px;
+object-fit:cover;
+border-radius:50%;
+border:8px solid #6c63ff;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+transition:.5s;
+}
+
+.about img:hover{
+transform:scale(1.05);
+}
+
+.about-text h2{
+font-size:40px;
+color:#6c63ff;
+margin-bottom:15px;
+}
+
+.about-text p{
+font-size:18px;
+line-height:1.8;
+}
+
+/* SKILLS */
+
+.skills{
+padding:80px 10%;
+text-align:center;
+}
+
+.skills h2{
+font-size:40px;
+margin-bottom:30px;
+color:#6c63ff;
+}
+
+.skill{
+display:inline-block;
+margin:10px;
+padding:12px 25px;
+background:#6c63ff;
+color:white;
+border-radius:30px;
+transition:.3s;
+}
+
+.skill:hover{
+background:#4f46e5;
+transform:translateY(-5px);
+}
+
+/* PROJECTS */
+
+.projects{
+padding:80px 10%;
+background:white;
+}
+
+.projects h2{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#6c63ff;
+}
+
+.project-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(108,99,255,.3);
+}
+
+.card h3{
+color:#6c63ff;
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 10%;
+}
+
+.contact h2{
+text-align:center;
+font-size:40px;
+color:#6c63ff;
+margin-bottom:30px;
+}
+
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+input:focus,
+textarea:focus{
+outline:none;
+border:2px solid #6c63ff;
+}
+
+button{
+padding:15px;
+background:#6c63ff;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+button:hover{
+background:#4f46e5;
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+padding:15px;
+}
+
+nav ul{
+margin-top:10px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.about-container{
+flex-direction:column;
+text-align:center;
+}
+
+.project-container{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Tanvi</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Tanvi Shelar</h1>
+
+<a href="#about" class="btn">
+Explore Portfolio
+</a>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<div class="about-container">
+
+<img src="tanvi.jpg.jpg" alt="Tanvi Shelar">
+
+<div class="about-text">
+
+<h2>About Me</h2>
+I'm Tanvi Shelar, an MCA student and aspiring software developer. Currently, 
+I am gaining practical experience through my internship in web development. 
+I enjoy building responsive websites, learning new technologies, and solving real-world problems through code.
+I'm always eager to grow my skills and contribute to meaningful projects.
+<p>                                                                                                                                                                                     
+
+</div>
+
+</div>
+
+</section>
+
+<section class="skills" id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">MySQL</div>
+<div class="skill">Android</div>
+<div class="skill">GitHub</div>
+<div class="skill">PHP</div>
+</section>
+
+<section class="projects" id="projects">
+
+<h2>My Projects</h2>
+
+<div class="project-container">
+
+ <div class="card">
+<h3>Location Mapping System</h3>
+<p>
+A web application that displays locations on maps and helps users find nearby places.
+</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio website using HTML & CSS.</p>
+</div>
+
+<div class="card">
+<h3>Online vehicle parking Management system</h3>
+<p>A web-based system that allows users to manage vehicle
+    parking.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Tanvi sanjay shelar">
+
+<input type="email" placeholder="tanvishelar45@gmail.com">
+
+<textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Tanvi Shelar | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
