@@ -398,18 +398,54 @@ A web application that displays locations on maps and helps users find nearby pl
 
 <h2>Contact Me</h2>
 
-<form>
+<form id="contactForm">
 
-<input type="text" placeholder="Tanvi sanjay shelar">
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Your Name"
+        required
+    >
 
-<input type="email" placeholder="tanvishelar45@gmail.com">
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter Your Email"
+        required
+    >
 
-<textarea rows="5" placeholder="Enter Your Message"></textarea>
+    <textarea
+        id="message"
+        rows="5"
+        placeholder="Enter Your Message"
+        required
+    ></textarea>
 
-<button type="submit">Send Message</button>
+    <button type="submit">Send Message</button>
 
 </form>
 
+<script>
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    let contactData = {
+        name: name,
+        email: email,
+        message: message
+    };
+
+    localStorage.setItem("contactData", JSON.stringify(contactData));
+
+    alert("Message Saved Successfully!");
+
+    this.reset();
+});
+</script>
 </section>
 
 <footer>
